@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula Norte — Cursos en línea</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#202630;--muted:#626b77;--paper:#fbfaf7;--wine:#652636;--gold:#f6cf77;--line:#e7e1d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:16px "DM Sans",sans-serif}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}a{color:inherit;text-decoration:none}button{cursor:pointer;color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c18430;outline-offset:3px}h1,h2,h3,.brand{font-family:Manrope,sans-serif;margin:0;letter-spacing:-.045em}.wrap{width:min(1190px,calc(100% - 54px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:800;font-size:25px;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}.mark{background:var(--wine);color:var(--gold);display:grid;place-items:center;border-radius:10px;width:36px;height:36px;font-size:24px}.navlinks,.actions{display:flex;align-items:center;gap:24px}.navlinks a,.link{font-size:14px;font-weight:700}.link{border:0;background:none;padding:8px 0}.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;border:1px solid transparent;padding:12px 19px;border-radius:8px;background:var(--wine);color:#fff;font-weight:700}.outline{border-color:var(--line);background:#fff;color:var(--wine)}.gold{background:var(--gold);color:#382221}.count{display:inline-grid;place-items:center;font-size:12px;min-width:23px;height:23px;border-radius:50%;background:#f4e9eb}
+.hero{background:#401d28;color:white}.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;min-height:460px;align-items:center;gap:45px;padding-block:42px}.eyebrow{display:block;font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--wine);margin-bottom:13px}.hero .eyebrow{color:var(--gold)}h1{font-size:clamp(46px,5.2vw,76px);line-height:1.02;font-weight:800;max-width:565px}h1 span{color:var(--gold)}.hero p{color:#eedfe4;line-height:1.65;max-width:420px;margin:23px 0 26px}.photo{position:relative;height:357px;border-radius:18px;overflow:hidden;background:#79504a}.photo img,.cover img{width:100%;height:100%;object-fit:cover;display:block}.photo img{object-position:50% 42%}.photo figcaption{position:absolute;bottom:18px;left:18px;background:#fff;color:var(--wine);border-radius:8px;padding:9px 13px;font-size:13px;font-weight:800}figure{margin:0}.benefits{background:#f2ebe3;border-bottom:1px solid var(--line)}.benefits .wrap{display:flex;justify-content:space-around;gap:15px;padding-block:18px;font-weight:700;font-size:14px}.benefits span:first-letter{color:var(--wine)}
+section.catalog{padding:54px 0 70px}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:22px}h2{font-size:clamp(32px,4vw,46px);font-weight:800;line-height:1.09}.sectionhead p{margin:8px 0 0;color:var(--muted)}.search{display:flex;gap:8px}.search input,.search select{border:1px solid var(--line);border-radius:8px;background:#fff;padding:11px 12px;min-width:0}.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:21px}.pill{border:1px solid var(--line);background:#fff;border-radius:30px;padding:8px 14px;font-size:13px;font-weight:700}.pill[aria-pressed=true]{background:var(--wine);color:white;border-color:var(--wine)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}.cover{height:164px;background:#f0dfd3;display:block;position:relative}.cover span{position:absolute;left:12px;top:12px;border-radius:5px;background:var(--gold);padding:5px 8px;font-size:11px;font-weight:800}.body{padding:17px 19px;flex:1}.body h3{font-size:22px;line-height:1.2;margin:6px 0}.body h3 button{border:0;background:none;padding:0;text-align:left;font:inherit;font-weight:800}.category{color:var(--wine);font-size:11px;font-weight:800;letter-spacing:.095em;text-transform:uppercase}.meta{color:var(--muted);font-size:13px;margin:7px 0}.star{color:#925400;font-weight:800}.foot{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:13px 19px;font-weight:800}.foot .btn{padding:7px 12px;font-size:13px}.results{color:var(--muted);font-size:13px;margin:0 0 11px}.empty{grid-column:1/-1;border:1px dashed var(--line);padding:30px;text-align:center;border-radius:10px}
+footer{background:#311e26;color:#f5e8e9;padding:30px 0}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}footer small{color:#e1cbd1}dialog{width:min(550px,calc(100% - 30px));max-height:88vh;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);padding:26px;box-shadow:0 18px 60px #0004}dialog::backdrop{background:#23121abc}.close{float:right;border:1px solid var(--line);background:white;border-radius:8px;padding:5px 11px;font-size:20px;margin-left:10px}dialog h2{font-size:31px;margin-bottom:14px}dialog p,dialog li{line-height:1.55}dialog .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}dialog .row button{flex-shrink:0}dialog progress{width:100%;accent-color:var(--wine)}.toast{position:fixed;right:20px;bottom:20px;background:#311e26;color:white;border-radius:8px;padding:10px 16px;z-index:2}.toast:empty{display:none}
+@media(max-width:850px){.hero .wrap{gap:24px}.grid{grid-template-columns:repeat(2,1fr)}.sectionhead{align-items:start;flex-direction:column}.navlinks{display:none}}
+@media(max-width:590px){.wrap{width:calc(100% - 30px)}nav{gap:8px;min-height:65px}.brand{font-size:19px;gap:5px}.mark{width:29px;height:29px;font-size:19px}.actions{gap:7px}.actions .btn{padding:6px 7px;font-size:12px}.actions .link{font-size:12px}.hero .wrap{grid-template-columns:1fr;padding-block:32px}.photo{height:215px}.benefits .wrap{flex-wrap:wrap;justify-content:start;font-size:12px}.grid{grid-template-columns:1fr}.search{width:100%}.search input{flex:1}.search select{max-width:45%}.cover{height:180px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Principal"><a class="brand" href="#"><span class="mark" aria-hidden="true">✦</span>Aula Norte</a><div class="navlinks"><a href="#cursos">Explorar cursos</a><a href="#categorias">Categorías</a></div><div class="actions"><button class="link" data-action="library">Mi aprendizaje</button><button class="btn outline" data-action="cart">Carrito <span class="count" id="count">0</span></button></div></nav></header>
+<main>
+<div class="hero"><div class="wrap"><div><span class="eyebrow">Marketplace de cursos online</span><h1>Aprende a tu ritmo. <span>Avanza a tu manera.</span></h1><p>Elige el curso que te interesa y pon en práctica lo aprendido con ejercicios que puedes hacer a tu ritmo.</p><a class="btn gold" href="#cursos">Explorar cursos <span aria-hidden="true">↗</span></a></div><figure class="photo"><img alt="Estudiante tomando apuntes junto a su portátil" src="https://www.ev.org.br/Uploads/paginas/about_desk.jpg"><figcaption>✦ &nbsp; Estudia donde quieras</figcaption></figure></div></div>
+<div class="benefits"><div class="wrap"><span>✓ &nbsp; Compra por curso</span><span>◷ &nbsp; Aprende a tu ritmo</span><span>✦ &nbsp; Ejercicios prácticos</span></div></div>
+<section class="catalog wrap" id="cursos"><div class="sectionhead"><div><span class="eyebrow">Catálogo</span><h2>Encuentra tu próximo curso</h2><p>Explora por tema y encuentra un curso para tu nivel.</p></div><div class="search"><input id="query" type="search" placeholder="Buscar cursos…" aria-label="Buscar cursos"><select id="sort" aria-label="Ordenar cursos"><option value="featured">Destacados</option><option value="price">Menor precio</option><option value="rating">Mejor valorados</option></select></div></div><div class="filters" id="categorias" aria-label="Categorías"></div><p class="results" id="results" aria-live="polite"></p><div class="grid" id="grid"></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#"><span class="mark" aria-hidden="true">✦</span>Aula Norte</a><small>Catálogo y compras de demostración · Precios en USD</small><a href="#cursos">Explorar cursos ↑</a></div></footer>
+<dialog id="panel" aria-labelledby="dialog-title"><button class="close" data-action="close" aria-label="Cerrar">×</button><div id="panel-content"></div></dialog><div class="toast" role="status" id="toast"></div>
+<script>
+const photos = [
+  'photo-1558655146-9f40138edfeb','photo-1461749280684-dccba630e2f6','photo-1551288049-bebda4e38f71',
+  'photo-1460925895917-afdab827c52f','photo-1542038784456-1ea8e935640e','photo-1454165804606-c3d57bc86b40'
+];
+const courses = [
+  ['d','Diseño','Diseño UX/UI con Figma','Valentina Ruiz',39,4.9,'Inicial','10 h','Más vendido','Diseña una interfaz, comprueba si se entiende y convierte tus pantallas en un prototipo navegable.',['Define una tarea concreta para tu usuario, como reservar una cita. Dibuja dos caminos posibles y elige el que requiera menos decisiones.','Crea un marco y convierte un botón en componente. Duplica la instancia y verifica que los cambios del componente se reflejan en ambas pantallas.','En la pestaña Prototipo, conecta las pantallas e invita a alguien a completar la tarea sin ayuda. Anota dónde duda.']],
+  ['w','Tecnología','Desarrollo web desde cero','Diego Martínez',49,4.8,'Inicial','16 h','','Crea y adapta una página con HTML, CSS y JavaScript.',['Escribe un encabezado, un contenido principal y un pie de página. Usa un título de nivel uno para identificar el propósito de la página.','En CSS, usa una cuadrícula con columnas flexibles y prueba el resultado en una pantalla estrecha. Revisa que ningún elemento desborde.','Asocia un evento click a un botón y cambia el texto de un párrafo. Comprueba que el botón también funciona con el teclado.']],
+  ['a','Datos','Análisis de datos con Excel','Camila Torres',29,4.9,'Intermedio','8 h','','Prepara datos, construye resúmenes y presenta resultados con gráficos.',['Importa una tabla de ventas y revisa fechas, valores vacíos y duplicados antes de calcular totales.','Crea una tabla dinámica con categorías en las filas e ingresos en valores. Aplica un filtro por mes y comprueba los subtotales.','Grafica los ingresos por categoría y escribe una frase que resuma lo observado. Incluye la moneda en el eje.']],
+  ['m','Negocios','Estrategia de marketing digital','Mateo Aguilar',35,4.7,'Inicial','9 h','','Define un público y mide los resultados de una campaña.',['Escribe qué problema resuelve tu oferta y describe a una persona que lo tenga.','Elige un canal y escribe dos mensajes que destaquen beneficios diferentes.','Define una conversión y calcula la tasa dividiendo conversiones entre visitas.']],
+  ['f','Diseño','Fotografía creativa','Elena Castro',25,4.8,'Inicial','6 h','','Practica composición y luz con la cámara que tengas.',['Fotografía el mismo objeto desde tres alturas y compara cómo cambia la escena.','Busca luz lateral de una ventana y observa las sombras al girar el objeto.','Selecciona tres fotos que cuenten una historia y ordénalas de apertura a cierre.']],
+  ['g','Negocios','Gestión de proyectos','Andrés Ríos',42,4.8,'Intermedio','12 h','','Organiza entregables, fechas y responsabilidades de un proyecto.',['Redacta el objetivo del proyecto y una condición concreta para darlo por terminado.','Divide un entregable en tareas y marca qué tareas dependen de otras.','Crea un tablero con columnas pendientes, en curso y completadas. Define quién mueve cada tarea.']]
+].map(([id,cat,title,teacher,price,rating,level,hours,badge,desc,lessons],i)=>({id,cat,title,teacher,price,rating,level,hours,badge,desc,lessons,photo:'https://images.unsplash.com/'+photos[i]+'?auto=format&fit=crop&w=720&q=80'}));
+const topics=['Todos',...new Set(courses.map(c=>c.cat))];
+const lessonTitles=['Conceptos y primer ejercicio','Práctica guiada','Proyecto final'];
+const $=id=>document.getElementById(id);
+const panel=$('panel');
+const key='aulanorte-demo-v1';
+let state={cart:[],owned:[],done:{}};
+try {const saved=JSON.parse(localStorage.getItem(key));if(saved) state=saved;} catch {}
+let selected='Todos', openView='', timeout;
+const money=value=>new Intl.NumberFormat('es-EC',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(value);
+const course=id=>courses.find(c=>c.id===id);
+const norm=text=>text.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
+const btn=(label,action,id='',extra='')=>'<button class="btn '+extra+'" data-action="'+action+'" data-id="'+id+'">'+label+'</button>';
+function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{} $('count').textContent=state.cart.length;}
+function announce(msg){$('toast').textContent=msg;clearTimeout(timeout);timeout=setTimeout(()=>$('toast').textContent='',2700);}
+function render(){
+  const query=norm($('query').value.trim());
+  const result=courses.filter(c=>(selected==='Todos'||c.cat===selected)&&norm([c.title,c.teacher,c.cat,c.level].join(' ')).includes(query));
+  if($('sort').value==='price') result.sort((a,b)=>a.price-b.price);
+  if($('sort').value==='rating') result.sort((a,b)=>b.rating-a.rating);
+  $('results').textContent=result.length+' '+(result.length===1?'curso':'cursos');
+  $('grid').innerHTML=result.map(c=>`<article class="card"><a class="cover" href="#curso-${c.id}" data-action="detail" data-id="${c.id}" aria-label="Ver ${c.title}"><img loading="lazy" src="${c.photo}" alt="">${c.badge?'<span>'+c.badge+'</span>':''}</a><div class="body"><span class="category">${c.cat}</span><h3><button data-action="detail" data-id="${c.id}">${c.title}</button></h3><p class="meta">Por ${c.teacher}</p><p class="meta"><span class="star">★ ${c.rating.toFixed(1)}</span> &nbsp;·&nbsp; ${c.hours} &nbsp;·&nbsp; ${c.level}</p></div><div class="foot"><span>${state.owned.includes(c.id)?'Inscrito':money(c.price)}</span>${btn(state.owned.includes(c.id)?'Continuar':'Ver curso',state.owned.includes(c.id)?'classroom':'detail',c.id,'outline')}</div></article>`).join('')||'<div class="empty">No encontramos cursos. Prueba con otro tema o palabra.</div>';
+}
+function filters(){$('categorias').innerHTML=topics.map(t=>`<button class="pill" data-action="filter" data-id="${t}" aria-pressed="${t===selected}">${t}</button>`).join('');}
+function show(title,html){$('panel-content').innerHTML='<h2 id="dialog-title">'+title+'</h2>'+html;if(!panel.open)panel.showModal();panel.querySelector('.close').focus();}
+function detail(c){openView='detail';show(c.title,`<p class="meta">${c.cat} · ${c.level} · ${c.hours} · Por ${c.teacher}</p><p>${c.desc}</p><h3>Temario</h3><ol>${lessonTitles.map(l=>'<li>'+l+'</li>').join('')}</ol>`+(state.owned.includes(c.id)?btn('Ir al aula','classroom',c.id):state.cart.includes(c.id)?btn('Ver carrito','cart'):btn('Añadir al carrito · '+money(c.price),'add',c.id)));}
+function cart(){openView='cart';const items=state.cart.map(course);show('Tu carrito',items.length?items.map(c=>`<div class="row"><div><strong>${c.title}</strong><br>${money(c.price)}</div>${btn('Quitar','remove',c.id,'outline')}</div>`).join('')+`<p><strong>Total · ${money(items.reduce((sum,c)=>sum+c.price,0))}</strong></p><p>Compra de demostración. No se efectuará ningún cargo.</p>`+btn('Simular compra','checkout'):'<p>Tu carrito está vacío.</p>'+btn('Ver catálogo','browse'));}
+function library(){openView='library';show('Mi aprendizaje',state.owned.length?state.owned.map(id=>{const c=course(id);return `<div class="row"><div><strong>${c.title}</strong><br><small>${(state.done[id]||[]).length} de ${c.lessons.length} lecciones completadas</small></div>${btn('Abrir aula','classroom',id,'outline')}</div>`;}).join(''):'<p>Aquí aparecerán los cursos que adquieras en la demostración.</p>'+btn('Ver catálogo','browse'));}
+function classroom(c,index){const done=state.done[c.id]||[];const current=index??c.lessons.findIndex((_,i)=>!done.includes(i));const i=Math.max(0,current);show(c.title,`<p>${done.length} de ${c.lessons.length} lecciones completadas</p><progress aria-label="Progreso del curso" value="${done.length}" max="${c.lessons.length}"></progress><ol>${lessonTitles.map((l,n)=>'<li>'+btn((done.includes(n)?'✓ ':'')+l,'lesson',c.id+':'+n,n===i?'':'outline')+'</li>').join('')}</ol><h3>${lessonTitles[i]}</h3><p>${c.lessons[i]}</p>`+(done.includes(i)?'<p>✓ Lección completada</p>':btn('Marcar como completada','complete',c.id+':'+i))+' <p>'+btn('Mi aprendizaje','library','','outline')+'</p>');}
+document.addEventListener('click',event=>{
+  const target=event.target.closest('[data-action]');if(!target)return;
+  event.preventDefault();const {action,id}=target.dataset;
+  switch(action){
+    case 'filter': selected=id;filters();render();[...$('categorias').children].find(node=>node.dataset.id===id).focus();break;
+    case 'detail': detail(course(id));break;
+    case 'cart': cart();break;
+    case 'close': panel.close();break;
+    case 'browse': panel.close();location.hash='cursos';$('query').focus({preventScroll:true});break;
+    case 'add': if(!state.cart.includes(id)&&!state.owned.includes(id))state.cart.push(id);save();cart();break;
+    case 'remove': state.cart=state.cart.filter(item=>item!==id);save();cart();break;
+    case 'checkout': if(openView==='cart'&&state.cart.length){state.owned=[...new Set([...state.owned,...state.cart])];state.cart=[];save();render();library();announce('Compra simulada completada');}break;
+    case 'library': library();break;
+    case 'classroom': if(state.owned.includes(id))classroom(course(id));break;
+    case 'lesson':
+    case 'complete': {
+      const [courseId,lesson]=id.split(':');const index=Number(lesson), c=course(courseId);
+      if(!state.owned.includes(courseId)||!c?.lessons[index])break;
+      if(action==='complete'){state.done[courseId]=[...new Set([...(state.done[courseId]||[]),index])];save();}
+      classroom(c,index);break;
+    }
+  }
+});
+$('query').addEventListener('input',render);$('sort').addEventListener('change',render);
+save();filters();render();
+</script>
+</body>
+</html>
